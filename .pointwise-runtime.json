@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-B", "-m", "compileall", "-q", "recorder", "tests", "scripts", "verify.py", "demo.py"]
+  ],
+  "verify": ["python3", "-B", "verify.py"],
+  "demo": ["python3", "-B", "demo.py"]
+}
